@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["BurstAnalyzerModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.burstanalyzer.BurstAnalyzerModule"]
+  }
+}
